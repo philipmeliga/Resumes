@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Builder</title>
+<link rel="stylesheet" href="/Resumes/res.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>Resume Builder</h1>
+  
+  <!-- Basic Info -->
+  <section>
+    <h2>Basic Info</h2>
+    <input type="text" placeholder="Full Name" id="name">
+    <input type="email" placeholder="Email" id="email">
+    <input type="text" placeholder="Phone" id="phone">
+    <input type="text" placeholder="Address" id="address">
+    <label>Profile Picture: <input type="file" id="profilePic"></label>
+  </section>
+
+  <!-- About Me -->
+  <section>
+    <h2>About Me</h2>
+    <textarea placeholder="Write a short professional summary" id="about"></textarea>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2>Education</h2>
+    <div id="educationContainer">
+      <div class="eduEntry">
+        <input type="text" placeholder="School/University">
+        <input type="text" placeholder="Degree / Course">
+        <input type="text" placeholder="Graduation Year">
+      </div>
+    </div>
+    <button type="button" onclick="addEducation()">Add Education</button>
+  </section>
+
+  <!-- Work Experience -->
+  <section>
+    <h2>Work Experience</h2>
+    <div id="experienceContainer">
+      <div class="expEntry">
+        <input type="text" placeholder="Job Title">
+        <input type="text" placeholder="Company / Organization">
+        <input type="text" placeholder="Duration">
+        <textarea placeholder="Responsibilities / Achievements"></textarea>
+      </div>
+    </div>
+    <button type="button" onclick="addExperience()">Add Experience</button>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <input type="text" placeholder="Separate skills with commas" id="skills">
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+    <div id="projectContainer">
+      <div class="projEntry">
+        <input type="text" placeholder="Project Name">
+        <textarea placeholder="Description"></textarea>
+        <input type="text" placeholder="Technologies Used">
+      </div>
+    </div>
+    <button type="button" onclick="addProject()">Add Project</button>
+  </section>
+
+  <!-- Certifications -->
+  <section>
+    <h2>Certifications & Awards</h2>
+    <div id="certContainer">
+      <div class="certEntry">
+        <input type="text" placeholder="Certificate Name">
+        <input type="text" placeholder="Issuing Organization">
+        <input type="text" placeholder="Year">
+      </div>
+    </div>
+    <button type="button" onclick="addCert()">Add Certification</button>
+  </section>
+
+  <button type="button" onclick="generateResume()">Generate Resume</button>
+  <button type="button" onclick="downloadPDF()">Download PDF</button>
+
+  <!-- Preview -->
+  <section>
+    <h2>Resume Preview</h2>
+    <div id="resumePreview" class="preview"></div>
+  </section>
+</div>
+
+<script src="Resumes/res.js"></script>
+</body>
+</html>

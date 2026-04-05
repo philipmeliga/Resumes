@@ -93,6 +93,17 @@ function generateResume() {
   html2pdf().set(opt).from(element).save();
 }
 
+function previewProfilePic(event) {
+  const file = event.target.files[0];
+  const reader = new FileReader();
+  reader.onload = function() {
+    const img = document.getElementById('profilePreview');
+    img.src = reader.result;
+    img.style.display = 'block'; // show the image
+  };
+  if(file) reader.readAsDataURL(file);
+}
+
   preview.innerHTML = `
     <h2>${name}</h2>
     <p>Email: ${email} | Phone: ${phone} | Address: ${address}</p>

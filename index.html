@@ -18,7 +18,13 @@
     <input type="email" placeholder="Email" id="email">
     <input type="text" placeholder="Phone" id="phone">
     <input type="text" placeholder="Address" id="address">
-    <label>Profile Picture: <input type="file" id="profilePic"></label>
+    
+    
+    <label>Profile Picture: 
+  <input type="file" id="profilePic" accept="image/*" onchange="previewProfilePic(event)">
+</label>
+<img id="profilePreview" src="" alt="Profile Picture" style="width:120px; height:120px; border-radius:50%; display:none; margin-top:10px;">
+
   </section>
 
   <!-- About Me -->
